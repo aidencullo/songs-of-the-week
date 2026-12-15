@@ -74,12 +74,21 @@
     }
   }
 
+  function iconFor(label) {
+    const k = (label || "").toLowerCase();
+    if (k.includes("youtube")) return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.11-2.13C19.55 3.57 12 3.57 12 3.57s-7.55 0-9.39.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .61 5.8 3 3 0 0 0 2.11 2.13c1.84.5 9.39.5 9.39.5s7.55 0 9.39-.5a3 3 0 0 0 2.11-2.13A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>';
+    if (k.includes("spotify")) return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0Zm5.503 17.308a.748.748 0 0 1-1.03.249c-2.82-1.723-6.37-2.113-10.55-1.158a.75.75 0 1 1-.334-1.463c4.575-1.045 8.5-.595 11.665 1.34a.75.75 0 0 1 .249 1.032Zm1.47-3.27a.937.937 0 0 1-1.29.31c-3.228-1.984-8.148-2.559-11.965-1.4a.938.938 0 0 1-.544-1.794c4.36-1.323 9.78-.682 13.49 1.598a.937.937 0 0 1 .309 1.286Zm.126-3.405C15.227 8.34 8.83 8.128 5.118 9.255a1.125 1.125 0 1 1-.654-2.153c4.262-1.294 11.35-1.044 15.83 1.616a1.125 1.125 0 0 1-1.195 1.905Z"/></svg>';
+    if (k.includes("apple")) return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C3.31 15.8 3.95 8.79 8.86 8.53c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.34 4.86ZM12.03 8.3c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25Z"/></svg>';
+    if (k.includes("soundcloud")) return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M1 18.5a.5.5 0 0 1-.5-.5v-3.2a.5.5 0 0 1 1 0V18a.5.5 0 0 1-.5.5Zm2.2.3a.5.5 0 0 1-.5-.5v-5.1a.5.5 0 0 1 1 0v5.1a.5.5 0 0 1-.5.5Zm2.2.2a.5.5 0 0 1-.5-.5v-6.8a.5.5 0 0 1 1 0V18.5a.5.5 0 0 1-.5.5Zm2.2 0a.5.5 0 0 1-.5-.5v-7.2a.5.5 0 0 1 1 0v7.2a.5.5 0 0 1-.5.5Zm2.2 0a.5.5 0 0 1-.5-.5V9.2c0-.2.12-.38.3-.46a4.8 4.8 0 0 1 6.67 3.86 2.9 2.9 0 0 1 3.03 2.9A3.4 3.4 0 0 1 16 19H9.8a.5.5 0 0 1-.5-.5Z"/></svg>';
+    return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3ZM5 5h6v2H7v10h10v-4h2v6H5V5Z"/></svg>';
+  }
+
   function renderLinks(links, primaryUrl) {
     const arr = Array.isArray(links) && links.length ? links : (primaryUrl ? [{ label: linkLabel(primaryUrl), url: primaryUrl }] : []);
     if (!arr.length) return "";
     return '<div class="song-links">' + arr.map(function (l) {
       const label = l.label || linkLabel(l.url);
-      return '<a href="' + escapeHtml(l.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(label) + ' &nearr;</a>';
+      return '<a class="icon-link" href="' + escapeHtml(l.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + escapeHtml(label) + '" title="' + escapeHtml(label) + '">' + iconFor(label) + '<span class="sr-only">' + escapeHtml(label) + '</span></a>';
     }).join("") + '</div>';
   }
 
