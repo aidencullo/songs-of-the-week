@@ -6,9 +6,10 @@
  *   weekOf  - Monday/start date label for the week (YYYY-MM-DD)
  *   title   - song title
  *   artist  - artist name
- *   url     - link to the song
+ *   url     - primary link to the song (YouTube etc.)
  *   image   - image/cover URL (optional)
- *   note    - optional short note (string or "")
+ *   vibe    - short description of the vibe
+ *   links   - optional array of {label, url} for other platforms
  */
 const WEEKS = [
   {
@@ -17,7 +18,12 @@ const WEEKS = [
     artist: "TIF",
     url: "https://www.youtube.com/watch?v=yytAXS0b4S4",
     image: "https://i.ytimg.com/vi/yytAXS0b4S4/hqdefault.jpg",
-    note: "Raw live session energy — TIF stretching the melody with grit and emotion."
+    vibe: "Raw live-session emotion — smoky, urgent, and intimate, like a late-night confession.",
+    links: [
+      { label: "YouTube", url: "https://www.youtube.com/watch?v=yytAXS0b4S4" },
+      { label: "Spotify", url: "https://open.spotify.com/track/45AV64cd7sQug01Ws39Xay" },
+      { label: "Apple Music", url: "https://music.apple.com/fr/song/demain-cest-b3id-live-session/1714822054" }
+    ]
   },
   {
     weekOf: "2026-12-08",
@@ -25,6 +31,11 @@ const WEEKS = [
     artist: "TIF",
     url: "https://www.youtube.com/watch?v=6DOvy33conI",
     image: "https://i.ytimg.com/vi/6DOvy33conI/hqdefault.jpg",
-    note: "Dark, hypnotic Algerian rap with a cold, driving beat — TIF locked in."
+    vibe: "Dark, hypnotic, and cold — a steady nocturnal drive that keeps you locked in.",
+    links: [
+      { label: "YouTube", url: "https://www.youtube.com/watch?v=6DOvy33conI" },
+      { label: "Spotify", url: "https://open.spotify.com/track/2TGYuRTey2zmIyntItEZi5" },
+      { label: "Apple Music", url: "https://music.apple.com/us/album/houma-sweet-houma/1622667043" }
+    ]
   }
 ];
