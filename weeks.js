@@ -13,6 +13,14 @@
 const WEEKS = [
   {
     weekOf: "2026-12-15",
+    title: "DEMAIN C'EST B3ID (LIVE SESSION)",
+    artist: "TIF",
+    url: "https://www.youtube.com/watch?v=yytAXS0b4S4",
+    image: "https://i.ytimg.com/vi/yytAXS0b4S4/hqdefault.jpg",
+    note: "Raw live session energy — TIF stretching the melody with grit and emotion."
+  },
+  {
+    weekOf: "2026-12-08",
     title: "HSH",
     artist: "TIF",
     url: "https://www.youtube.com/watch?v=6DOvy33conI",
