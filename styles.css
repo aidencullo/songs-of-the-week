@@ -1,0 +1,241 @@
+:root {
+  --bg: #f6f4ef;
+  --fg: #161616;
+  --muted: #5a5a5a;
+  --line: #d6d2c8;
+  --accent: #1f5eff;
+  --card: #fffdf9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+.site-header {
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 56px);
+  line-height: 1.05;
+  margin: 0 0 12px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+
+.section-head h2 {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.count {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.current {
+  margin-bottom: 48px;
+}
+
+.week-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 28px 28px 24px;
+}
+
+.week-card.current-card {
+  border-left: 4px solid var(--accent);
+  padding-left: 24px;
+}
+
+.week-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  align-items: baseline;
+  margin-bottom: 14px;
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.week-label {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.song-title {
+  font-size: clamp(24px, 4vw, 36px);
+  line-height: 1.15;
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.song-artist {
+  font-size: 16px;
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.song-note {
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: #333;
+  max-width: 60ch;
+}
+
+.song-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  font-size: 13px;
+}
+
+.song-links a {
+  color: var(--fg);
+  text-decoration: none;
+  border-bottom: 1px solid var(--fg);
+  padding-bottom: 1px;
+}
+
+.song-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.week-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.week-row {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.week-row-date {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.week-row-song {
+  min-width: 0;
+}
+
+.week-row-title {
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.week-row-artist {
+  color: var(--muted);
+}
+
+.week-row-link a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 12px;
+  border-bottom: 1px solid transparent;
+}
+
+.week-row-link a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 14px;
+  padding: 24px 0;
+  margin: 0;
+}
+
+.site-footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 32px 18px 48px;
+  }
+  .week-card {
+    padding: 22px 20px;
+  }
+  .week-card.current-card {
+    padding-left: 16px;
+  }
+  .week-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .week-row-link {
+    margin-top: 4px;
+  }
+}

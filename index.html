@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Songs of the Week</title>
+  <meta name="description" content="One song, every week.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <p class="eyebrow">WEEKLY LOG</p>
+      <h1>Songs of the Week</h1>
+      <p class="tagline">One song, every week. Saved here.</p>
+    </header>
+
+    <main>
+      <section class="current" id="current">
+        <!-- current week rendered by JS -->
+      </section>
+
+      <section class="archive">
+        <div class="section-head">
+          <h2>Archive</h2>
+          <p class="count" id="count"></p>
+        </div>
+        <ul class="week-list" id="week-list">
+          <!-- weeks rendered by JS -->
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Started Dec 15, 2026</p>
+    </footer>
+  </div>
+
+  <script src="weeks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
