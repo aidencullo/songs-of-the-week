@@ -386,3 +386,153 @@ h1 {
 .week-row-songline {
   min-width: 0;
 }
+
+/* multi-song week layout */
+.week-vibe {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #333;
+  max-width: 65ch;
+}
+.week-count {
+  color: var(--muted);
+}
+.songs-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.song-item {
+  border: 1px solid var(--line);
+  background: #fbfaf7;
+  min-width: 0;
+}
+.song-cover-link {
+  display: block;
+  border-bottom: none !important;
+}
+.song-cover {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  background: #e9e6df;
+  border-bottom: 1px solid var(--line);
+  filter: grayscale(100%) contrast(1.03);
+  transition: filter 0.2s ease;
+}
+.song-cover-link:hover .song-cover {
+  filter: grayscale(0%);
+}
+.song-cover-empty {
+  aspect-ratio: 1 / 1;
+}
+.song-body {
+  padding: 14px 14px 16px;
+}
+.song-num {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+}
+.song-item .song-title {
+  font-size: 18px;
+  line-height: 1.2;
+  margin: 0 0 6px;
+}
+.song-item .song-artist {
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+.song-item .song-links {
+  gap: 8px 12px;
+  font-size: 12px;
+}
+
+/* featured artist */
+.featured-artist {
+  margin-bottom: 48px;
+}
+.featured-artist-card {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 24px;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+.featured-artist-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  display: block;
+  filter: grayscale(100%);
+}
+.featured-artist-label {
+  margin: 0 0 6px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.featured-artist-name {
+  margin: 0 0 8px;
+  font-size: 28px;
+  line-height: 1.1;
+}
+.featured-artist-note {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: #333;
+  max-width: 55ch;
+}
+
+/* archive row tweaks */
+.row-thumbs {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.row-thumbs .row-thumb {
+  width: 40px;
+  height: 40px;
+}
+.week-row-main {
+  grid-template-columns: auto 180px 1fr;
+}
+.week-row-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.row-open {
+  color: var(--muted);
+  font-size: 12px;
+}
+.week-row:hover .row-open {
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .featured-artist-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .featured-artist-image {
+    width: 96px;
+    height: 96px;
+  }
+  .week-row-main {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .week-row-song {
+    padding-left: 0;
+  }
+}
