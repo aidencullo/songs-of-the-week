@@ -55,17 +55,27 @@
     const url = entry.url
       ? '<div class="song-links"><a href="' + escapeHtml(entry.url) + '" target="_blank" rel="noopener noreferrer">Listen on ' + escapeHtml(linkLabel(entry.url)) + ' &rarr;</a></div>'
       : "";
+    const image = entry.image
+      ? '<a class="cover-link" href="' + escapeHtml(entry.url || "#") + '" target="_blank" rel="noopener noreferrer">' +
+          '<img class="cover" src="' + escapeHtml(entry.image) + '" alt="' + escapeHtml(entry.title) + ' cover" loading="lazy">' +
+        '</a>'
+      : "";
 
     currentEl.innerHTML =
       '<article class="week-card current-card">' +
-        '<div class="week-meta">' +
-          '<span class="week-label">' + escapeHtml(weekLabel(index, total)) + '</span>' +
-          '<span class="week-date">Week of ' + escapeHtml(formatWeek(entry.weekOf)) + '</span>' +
+        '<div class="week-card-inner">' +
+          (image ? '<div class="cover-wrap">' + image + '</div>' : '') +
+          '<div class="week-card-body">' +
+            '<div class="week-meta">' +
+              '<span class="week-label">' + escapeHtml(weekLabel(index, total)) + '</span>' +
+              '<span class="week-date">Week of ' + escapeHtml(formatWeek(entry.weekOf)) + '</span>' +
+            '</div>' +
+            '<h2 class="song-title">' + escapeHtml(entry.title) + '</h2>' +
+            '<p class="song-artist">' + escapeHtml(entry.artist) + '</p>' +
+            note +
+            url +
+          '</div>' +
         '</div>' +
-        '<h2 class="song-title">' + escapeHtml(entry.title) + '</h2>' +
-        '<p class="song-artist">' + escapeHtml(entry.artist) + '</p>' +
-        note +
-        url +
       '</article>';
   }
 
@@ -80,15 +90,21 @@
         const url = entry.url
           ? '<a href="' + escapeHtml(entry.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(linkLabel(entry.url)) + ' &nearr;</a>'
           : "";
+        const thumb = entry.image
+          ? '<img class="row-thumb" src="' + escapeHtml(entry.image) + '" alt="" loading="lazy">'
+          : '<div class="row-thumb row-thumb-empty"></div>';
         return (
           '<li class="week-row">' +
-            '<div class="week-row-date">' +
-              '<span class="week-row-num">' + escapeHtml(weekLabel(index, total)) + '</span>' +
-              '<span> · ' + escapeHtml(formatWeek(entry.weekOf)) + '</span>' +
-            '</div>' +
-            '<div class="week-row-song">' +
-              '<span class="week-row-title">' + escapeHtml(entry.title) + '</span>' +
-              '<span class="week-row-artist">' + escapeHtml(entry.artist) + '</span>' +
+            '<div class="week-row-main">' +
+              thumb +
+              '<div class="week-row-date">' +
+                '<span class="week-row-num">' + escapeHtml(weekLabel(index, total)) + '</span>' +
+                '<span class="week-row-date-text">' + escapeHtml(formatWeek(entry.weekOf)) + '</span>' +
+              '</div>' +
+              '<div class="week-row-song">' +
+                '<span class="week-row-title">' + escapeHtml(entry.title) + '</span>' +
+                '<span class="week-row-artist">' + escapeHtml(entry.artist) + '</span>' +
+              '</div>' +
             '</div>' +
             '<div class="week-row-link">' + url + '</div>' +
           '</li>'

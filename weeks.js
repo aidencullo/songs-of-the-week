@@ -7,6 +7,7 @@
  *   title   - song title
  *   artist  - artist name
  *   url     - link to the song
+ *   image   - image/cover URL (optional)
  *   note    - optional short note (string or "")
  */
 const WEEKS = [
@@ -15,6 +16,7 @@ const WEEKS = [
     title: "HSH",
     artist: "TIF",
     url: "https://www.youtube.com/watch?v=6DOvy33conI",
-    note: ""
+    image: "https://i.ytimg.com/vi/6DOvy33conI/hqdefault.jpg",
+    note: "Dark, hypnotic Algerian rap with a cold, driving beat — TIF locked in."
   }
 ];
