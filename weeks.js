@@ -60,7 +60,19 @@ const WEEKS = [
           { label: "YouTube", url: "https://www.youtube.com/watch?v=tiM5fOgtXXc" },
           { label: "Spotify", url: "https://open.spotify.com/track/0K7RrcTOdaRY0pz8TSwxnh" },
           { label: "TIDAL", url: "https://listen.tidal.com/search?q=TIF%20MATHUSALEM%20LIVE%20SESSION" },
-      { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20MATHUSALEM" }
+          { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20MATHUSALEM" }
+        ]
+      },
+      {
+        title: "PEACE & LOVE",
+        artist: "TIF",
+        url: "https://www.youtube.com/watch?v=z-sBV8LBVwI",
+        image: "https://i.ytimg.com/vi/z-sBV8LBVwI/hqdefault.jpg",
+        links: [
+          { label: "YouTube", url: "https://www.youtube.com/watch?v=z-sBV8LBVwI" },
+          { label: "Spotify", url: "https://open.spotify.com/track/1GHIWNnUX7wyZjDhihyVze" },
+          { label: "TIDAL", url: "https://listen.tidal.com/search?q=TIF%20PEACE%20%26%20LOVE" },
+          { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20PEACE%20%26%20LOVE" }
         ]
       }
     ]
