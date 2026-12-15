@@ -22,7 +22,8 @@ const WEEKS = [
       links: [
         { label: "Spotify", url: "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH" },
         { label: "YouTube", url: "https://www.youtube.com/channel/UCXMi2HTig52VAex8P5WaFUw" },
-        { label: "Apple Music", url: "https://music.apple.com/us/artist/tif/1489812168" }
+        { label: "TIDAL", url: "https://listen.tidal.com/artist/18000836" },
+        { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF" }
       ]
     },
     songs: [
@@ -34,7 +35,8 @@ const WEEKS = [
         links: [
           { label: "YouTube", url: "https://www.youtube.com/watch?v=yytAXS0b4S4" },
           { label: "Spotify", url: "https://open.spotify.com/track/45AV64cd7sQug01Ws39Xay" },
-          { label: "Apple Music", url: "https://music.apple.com/fr/song/demain-cest-b3id-live-session/1714822054" }
+          { label: "TIDAL", url: "https://listen.tidal.com/search?q=TIF%20DEMAIN%20C%27EST%20B3ID%20LIVE%20SESSION" },
+      { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20DEMAIN%20C%27EST%20B3ID" }
         ]
       },
       {
@@ -45,7 +47,8 @@ const WEEKS = [
         links: [
           { label: "YouTube", url: "https://www.youtube.com/watch?v=6DOvy33conI" },
           { label: "Spotify", url: "https://open.spotify.com/track/2TGYuRTey2zmIyntItEZi5" },
-          { label: "Apple Music", url: "https://music.apple.com/us/album/houma-sweet-houma/1622667043" }
+          { label: "TIDAL", url: "https://listen.tidal.com/search?q=TIF%20HSH" },
+      { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20HSH" }
         ]
       },
       {
@@ -56,7 +59,8 @@ const WEEKS = [
         links: [
           { label: "YouTube", url: "https://www.youtube.com/watch?v=tiM5fOgtXXc" },
           { label: "Spotify", url: "https://open.spotify.com/track/0K7RrcTOdaRY0pz8TSwxnh" },
-          { label: "Apple Music", url: "https://music.apple.com/fr/song/mathusalem-live-session/1714822358" }
+          { label: "TIDAL", url: "https://listen.tidal.com/search?q=TIF%20MATHUSALEM%20LIVE%20SESSION" },
+      { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20MATHUSALEM" }
         ]
       }
     ]
