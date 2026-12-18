@@ -14,7 +14,7 @@
 const WEEKS = [
   {
     weekOf: "2026-12-15",
-    vibe: "Dark, hypnotic, and raw — TIF on repeat all week. Late-night confession energy.",
+    vibe: "Dark, hypnotic, and raw — TIF on repeat with a sharp Baby Keem twist. Late-night energy.",
     featuredArtist: {
       name: "TIF",
       image: "https://i.scdn.co/image/ab67616100005174743f2c0ddd0604477aad1866",
@@ -73,6 +73,18 @@ const WEEKS = [
           { label: "Spotify", url: "https://open.spotify.com/track/1GHIWNnUX7wyZjDhihyVze" },
           { label: "TIDAL", url: "https://listen.tidal.com/search?q=TIF%20PEACE%20%26%20LOVE" },
           { label: "SoundCloud", url: "https://soundcloud.com/search?q=TIF%20PEACE%20%26%20LOVE" }
+        ]
+      },
+      {
+        title: "booman",
+        artist: "Baby Keem",
+        url: "https://www.youtube.com/watch?v=Q3oIiiCFCSw",
+        image: "https://i.ytimg.com/vi/Q3oIiiCFCSw/hqdefault.jpg",
+        links: [
+          { label: "YouTube", url: "https://www.youtube.com/watch?v=Q3oIiiCFCSw" },
+          { label: "Spotify", url: "https://open.spotify.com/track/7m7zZuRVyRsQunMbcTc4e6" },
+          { label: "TIDAL", url: "https://listen.tidal.com/search?q=Baby%20Keem%20booman" },
+          { label: "SoundCloud", url: "https://soundcloud.com/search?q=Baby%20Keem%20booman" }
         ]
       }
     ]
