@@ -14,7 +14,7 @@
 const WEEKS = [
   {
     weekOf: "2026-12-21",
-    vibe: "New week — picking the five now.",
+    vibe: "Coming soon.",
     featuredArtist: null,
     songs: []
   },

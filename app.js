@@ -140,10 +140,10 @@
         '<div class="week-meta">' +
           '<span class="week-label">' + escapeHtml(badge) + '</span>' +
           '<span class="week-date">Week of ' + escapeHtml(formatWeek(entry.weekOf)) + '</span>' +
-          '<span class="week-count">' + songs.length + ' song' + (songs.length === 1 ? '' : 's') + '</span>' +
+          (songs.length ? '<span class="week-count">' + songs.length + ' song' + (songs.length === 1 ? '' : 's') + '</span>' : '') +
         '</div>' +
         vibe +
-        '<ul class="songs-grid">' + songsHtml + '</ul>' +
+        (songs.length ? '<ul class="songs-grid">' + songsHtml + '</ul>' : '<p class="coming-soon">Coming soon.</p>') +
       '</article>';
 
     renderFeatured(entry);

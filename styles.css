@@ -572,3 +572,11 @@ h1 {
   white-space: nowrap;
   border: 0;
 }
+
+.coming-soon {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
