@@ -19,7 +19,7 @@ const WEEKS = [
     songs: []
   },
   {
-    weekOf: "2026-12-15",
+    weekOf: "2026-12-14",
     vibe: "Dark, hypnotic, and raw — TIF on repeat with a sharp Baby Keem twist. Late-night energy.",
     featuredArtist: {
       name: "TIF",
