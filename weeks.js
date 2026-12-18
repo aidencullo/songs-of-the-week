@@ -13,6 +13,12 @@
  */
 const WEEKS = [
   {
+    weekOf: "2026-12-21",
+    vibe: "New week — picking the five now.",
+    featuredArtist: null,
+    songs: []
+  },
+  {
     weekOf: "2026-12-15",
     vibe: "Dark, hypnotic, and raw — TIF on repeat with a sharp Baby Keem twist. Late-night energy.",
     featuredArtist: {
